@@ -64,7 +64,8 @@ Le programme devrait maintenant s’exécuter et afficher une fenêtre vide.
 
 ### 1.2. Premier push
 
-Créez les méthodes demandées dans `Felix.java`. Voici un ![exemple](doc/felix.png) du résultat attendu. La qualité esthétique importe peu, c’est l’exercice git qui est important
+Créez les méthodes demandées dans `Felix.java`. Voici un exemple du résultat attendu. La qualité esthétique importe peu, c’est l’exercice git qui est important.
+![Exemple](doc/felix.png)
 
 Chacun doit implémenté une méthode différente. Dès que la première version est terminée, faites immédiatement un commit sur votre branche avec un message significatif `git commit -a -m ‘premiere implementation de ...’`.
 
@@ -99,4 +100,5 @@ Il peut y avoir des erreurs de placement des éléments. Faites une rotation des
 
 ### 1.6. Extension
 
-Ajoutez une ![souris](doc/mouse.png) dans les mêmes conditions de travail
+Ajoutez une souris dans les mêmes conditions de travail.
+ ![Souris](doc/mouse.png)
