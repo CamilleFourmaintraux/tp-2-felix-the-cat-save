@@ -1,4 +1,4 @@
-package main.java.fr.univlille.felixthecat;
+package fr.univlille.felixthecat;
 
 import javafx.application.Application;
 import javafx.scene.Group;

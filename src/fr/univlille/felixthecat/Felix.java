@@ -1,4 +1,4 @@
-package main.java.fr.univlille.felixthecat;
+package fr.univlille.felixthecat;
 
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.paint.Color;
