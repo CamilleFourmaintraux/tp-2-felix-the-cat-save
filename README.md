@@ -127,7 +127,7 @@ Le programme devrait maintenant s’exécuter et afficher une fenêtre vide.
 Si vous utilisez VS Code :
 
 L'utilisation de JavaFX nécessite d'adapter les fichiers de configuration du .vscode
-À ce sujet, voir [cette page réalisée par Géry](https://gitlab.univ-lille.fr/gery.casiez/javafxvscodeconfig/-/blob/main/.vscode/launch.json)
+À ce sujet, voir [cette page réalisée par Géry](https://gitlab.univ-lille.fr/gery.casiez/javafxvscodeconfig)
 
 
 ### Dessinez, c'est fusionné
