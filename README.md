@@ -114,11 +114,11 @@ Si vous utilisez Eclipse :
 
 -  Créez une librairie « utilisateur » dans Eclipse : Window > Preferences > Java > Build path > User libraries > New…
 Appelez la « javaFX » ;
- - Dans la bibliothèque créée, ajouter des « External JARs », selectionnez tous les jar de JavaFX dans le répertoire « /home/public/javafx-sdk-17.0.2/lib » (ou là ou vous avez décompressé l’archive) ;
+ - Dans la bibliothèque créée, ajouter des « External JARs », selectionnez tous les jar de JavaFX dans le répertoire « /home/public/javafx-sdk-17.0.2/lib » (ou là où vous avez décompressé l’archive) ;
  - Ajouter à votre projet la bibliothèque (clic droit sur le projet > Build path > Add librairy > User Library > javaFX) 
  - Lancer via Run Configuration en indiquant dans la zone de texte VM arguments 
  ```
- --module-path="/home/public/javafx-sdk-17.0.2" --add-modules=javafx.controls,javafx.fxml
+ --module-path="/home/public/javafx-sdk-17.0.2/lib" --add-modules=javafx.controls,javafx.fxml
  ```
 Le programme devrait maintenant s’exécuter et afficher une fenêtre vide.
 
