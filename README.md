@@ -24,8 +24,8 @@ Nous vous imposons des contraintes qui sont existantes dans certains projets du 
 Inscrivez au tableau votre nom sur un groupe en veillant bien à respecter les contraintes de taille et de voisinage.
 |n°|    A    |    B    |    C    |    D    |   (E)   |
 |--|---------|---------|---------|---------|---------|
-|1 | Gael    | Leo     | Axelle  | Ylies   |         |
-|2 | ...     | ...     | ...     | ...     | ...     |
+|Équipe 1 | Gael    | Leo     | Axelle  | Ylies   |         |
+|Équipe 2 | ...     | ...     | ...     | ...     | ...     |
 
  ### Configuration Git
 
