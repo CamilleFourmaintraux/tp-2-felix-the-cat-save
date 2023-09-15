@@ -84,6 +84,8 @@ git push
 
 Au besoin, résolvez les conflits (voir plus bas).  Répétez les merges jusqu’à ce que tout le monde ait l'ensemble.
 
+Maintenant que cette étape est supprimée, pensez à supprimez votre propre branche.
+
 ## Utilisation de git : même fichier, lignes différentes
 
 Cette fois, on va expérimenter l'écriture dans un même fichier, sur des lignes différentes.
@@ -182,4 +184,4 @@ Finalement, la requête peut être mergée. Attention à ne pas détruire votre 
 <a>![](doc/merge-approval.png)</a>
 
 
-Dans d’autres cas, on peut faire par exemple une branche pour corrigé un bug, et si la Pull/Merge Request est approuvée, on pourra détruire immédiatement cette branche.
+Dans d’autres cas, on peut faire par exemple une branche pour corriger un bug, et si la Pull/Merge Request est approuvée, on pourra détruire immédiatement cette branche.
