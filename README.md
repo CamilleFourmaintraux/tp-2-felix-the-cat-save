@@ -22,10 +22,11 @@ Nous vous imposons des contraintes qui sont existantes dans certains projets du 
  ### Formation du groupe
 
 Inscrivez au tableau votre nom sur un groupe en veillant bien à respecter les contraintes de taille et de voisinage.
-|n°|    A    |    B    |    C    |    D    |   (E)   |
-|--|---------|---------|---------|---------|---------|
+|n° equipe|    A    |    B    |    C    |    D    |   (E)   |
+|---------|---------|---------|---------|---------|---------|
 |Équipe 1 | Gael    | Leo     | Axelle  | Ylies   |         |
 |Équipe 2 | ...     | ...     | ...     | ...     | ...     |
+|Équipe 3 | Camille | ...     | ...     | ...     | ...     |
 
  ### Configuration Git
 
@@ -92,8 +93,8 @@ Cette fois, on va expérimenter l'écriture dans un même fichier, sur des ligne
 Répétez la procédure vue à l'étape précédente (en repartant de la création d'une branche) mais cette fois sur le présent fichier : *README.MD*
 Chaque membre du groupe va compléter le fichier qui suit en ajoutant son prénom et son nom à la ligne qui lui correspond.
 
- A. 
- B.
+ A. Camille FOURMAINTRAUX
+ B. Arthur DEBACQ
  C.
  D.
  E.
