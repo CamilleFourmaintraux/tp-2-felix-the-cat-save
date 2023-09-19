@@ -46,6 +46,12 @@ public class Felix {
 		head.setFill(javafx.scene.paint.Color.GREY);
 		head.setCenterX();
 		head.setCenterY();*/
-		gc.fillOval(25, 160, 200, 200);
+		gc.setFill(Color.LIGHTGRAY);
+		gc.fillOval(50, 50, 140, 150);
+	}
+	
+	public void drawNose(GraphicsContext gc) {
+		gc.setFill(Color.PINK);
+		gc.fillOval(130, 130, 10, 10);
 	}
 }
