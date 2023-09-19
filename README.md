@@ -95,8 +95,8 @@ Chaque membre du groupe va compléter le fichier qui suit en ajoutant son préno
 
  A. Camille FOURMAINTRAUX
  B. Arthur DEBACQ
- C.
- D.
+ C. Jules DELESPIERRE
+ D. Baptiste LEBON
  E.
 
 
