@@ -12,7 +12,7 @@ public class Felix {
 		drawHead(gc);
 		drawEyes(gc);
 		drawNose(gc);
-		//drawWiskers(gc);
+		drawWiskers(gc);
 	}
 	
 	
@@ -49,5 +49,21 @@ public class Felix {
 	public void drawNose(GraphicsContext gc) {
 		gc.setFill(Color.PINK);
 		gc.fillOval(120, 130, 10, 10);
+	}
+
+	public void drawWiskers(GraphicsContext gc){
+		// wiskers parameters
+		gc.setStroke(Color.BLACK);
+		gc.setLineWidth(3);
+
+		// left wiskers
+		gc.strokeLine(72, 118, 115, 131);
+		gc.strokeLine(70, 135, 115, 135);
+		gc.strokeLine(72, 148, 115, 138);
+
+		// right wiskers
+		gc.strokeLine(181, 120, 135, 132);
+		gc.strokeLine(187, 135, 135, 135);
+		gc.strokeLine(181, 148, 135, 138);
 	}
 }
