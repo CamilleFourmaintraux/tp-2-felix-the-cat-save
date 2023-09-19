@@ -1,16 +1,21 @@
 package fr.univlille.felixthecat;
 
 import javafx.scene.canvas.GraphicsContext;
+import javafx.scene.layout.Pane;
 import javafx.scene.paint.Color;
+import javafx.scene.shape.Circle;
 
 public class Felix {
-
+	
 	public void drawOn(GraphicsContext gc) {
 		/*drawHead(gc);
 		drawEyes(gc);
 		drawWiskers(gc);*/
-		drawEars(gc);		
+		drawEars(gc);	
+		drawHead(gc);
 	}
+	
+	
 
 	public void drawEars(GraphicsContext gc) {
 		gc.setFill(Color.DARKGRAY);
@@ -28,5 +33,13 @@ public class Felix {
 		gc.fillOval(100, 90, 10, 30);
 		gc.setFill(Color.BLUE);
 		gc.fillOval(160, 90, 10, 30);
+	}
+	
+	public void drawHead(GraphicsContext gc) {
+		/*Circle head = new Circle(50);
+		head.setFill(javafx.scene.paint.Color.GREY);
+		head.setCenterX();
+		head.setCenterY();*/
+		gc.fillOval(25, 160, 200, 200);
 	}
 }
