@@ -28,4 +28,11 @@ public class Felix {
 		ypoints[1] = 80.0;
 		gc.fillPolygon(xpoints, ypoints, 3);
 	}
+	
+	public void drawEyes(GraphicsContext gc) {
+		gc.setFill(Color.BLUE);
+		gc.fillOval(100, 90, 10, 30);
+		gc.setFill(Color.BLUE);
+		gc.fillOval(160, 90, 10, 30);
+	}
 }
