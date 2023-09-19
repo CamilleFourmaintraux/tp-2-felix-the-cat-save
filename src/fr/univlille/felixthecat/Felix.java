@@ -14,12 +14,18 @@ public class Felix {
 
 	public void drawEars(GraphicsContext gc) {
 		gc.setFill(Color.DARKGRAY);
-		double[] pos1 = new double[] {
-				20.0, 60.0, 0.0
+		double[] xpoints = new double[] {
+				70.0, 100.0, 75.0
 		};
-		double[] pos2 = new double[] {
-				180.0,190.0, 125.0
+		double[] ypoints = new double[] {
+				80.0, 65.0, 45.0
 		};
-		gc.fillPolygon(pos1, pos2, 3);
+		gc.fillPolygon(xpoints, ypoints, 3);
+		xpoints[0] = 140.0;
+		xpoints[1] = 170.0;
+		xpoints[2] = 165.0;
+		ypoints[0] = 65.0;
+		ypoints[1] = 80.0;
+		gc.fillPolygon(xpoints, ypoints, 3);
 	}
 }
