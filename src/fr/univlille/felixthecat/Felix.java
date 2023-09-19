@@ -11,11 +11,5 @@ public class Felix {
 		drawEars(gc);
 		drawWiskers(gc);*/
 	}
-	
-	public void drawEyes(GraphicsContext gc) {
-		gc.setFill(Color.BLUE);
-		gc.fillOval(100, 90, 10, 30);
-		gc.setFill(Color.BLUE);
-		gc.fillOval(160, 90, 10, 30);
-	}
+
 }
