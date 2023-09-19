@@ -22,4 +22,11 @@ public class Felix {
 		};
 		gc.fillPolygon(pos1, pos2, 3);
 	}
+	
+	public void drawEyes(GraphicsContext gc) {
+		gc.setFill(Color.BLUE);
+		gc.fillOval(100, 90, 10, 30);
+		gc.setFill(Color.BLUE);
+		gc.fillOval(160, 90, 10, 30);
+	}
 }
