@@ -8,11 +8,11 @@ import javafx.scene.shape.Circle;
 public class Felix {
 	
 	public void drawOn(GraphicsContext gc) {
-		/*drawHead(gc);
-		drawEyes(gc);
-		drawWiskers(gc);*/
 		drawEars(gc);	
 		drawHead(gc);
+		drawEyes(gc);
+		drawNose(gc);
+		//drawWiskers(gc);
 	}
 	
 	
@@ -36,22 +36,18 @@ public class Felix {
 	
 	public void drawEyes(GraphicsContext gc) {
 		gc.setFill(Color.BLUE);
-		gc.fillOval(100, 90, 10, 30);
+		gc.fillOval(90, 90, 10, 20);
 		gc.setFill(Color.BLUE);
-		gc.fillOval(160, 90, 10, 30);
+		gc.fillOval(150, 90, 10, 20);
 	}
 	
 	public void drawHead(GraphicsContext gc) {
-		/*Circle head = new Circle(50);
-		head.setFill(javafx.scene.paint.Color.GREY);
-		head.setCenterX();
-		head.setCenterY();*/
 		gc.setFill(Color.LIGHTGRAY);
 		gc.fillOval(50, 50, 140, 150);
 	}
 	
 	public void drawNose(GraphicsContext gc) {
 		gc.setFill(Color.PINK);
-		gc.fillOval(130, 130, 10, 10);
+		gc.fillOval(120, 130, 10, 10);
 	}
 }
