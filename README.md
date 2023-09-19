@@ -93,7 +93,7 @@ Répétez la procédure vue à l'étape précédente (en repartant de la créati
 Chaque membre du groupe va compléter le fichier qui suit en ajoutant son prénom et son nom à la ligne qui lui correspond.
 
  A. 
- B.
+ B. Arthur DEBACQ
  C.
  D.
  E.
