@@ -93,7 +93,7 @@ Cette fois, on va expérimenter l'écriture dans un même fichier, sur des ligne
 Répétez la procédure vue à l'étape précédente (en repartant de la création d'une branche) mais cette fois sur le présent fichier : *README.MD*
 Chaque membre du groupe va compléter le fichier qui suit en ajoutant son prénom et son nom à la ligne qui lui correspond.
 
- A. 
+ A. Camille FOURMAINTRAUX
  B. Arthur DEBACQ
  C.
  D.
